@@ -1,2 +1,2 @@
-- Nerfed the Excavation and Shock Foci Spells
-- Made the Arcane Workbench Relay charge wands slower
+- Fixed Aether's accessory menu button not being hidden properly
+- Caves generate less now, might cause some caves in worlds created before this version to end abruptly at chunk borders

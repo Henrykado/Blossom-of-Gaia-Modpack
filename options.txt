@@ -15,7 +15,7 @@ difficulty:0
 fancyGraphics:true
 ao:1
 clouds:true
-resourcePacks:["Partial Modernity","Matmos Default","Sonomagy TC4 v1.7.zip"]
+resourcePacks:["Partial Modernity","Matmos Default","Sonomagy TC4 v1.7.zip","VanillaTweaks"]
 lastServer:
 lang:en_US
 chatVisibility:0
@@ -141,9 +141,9 @@ key_openblocks.keybind.vario_vol_down:0
 key_key.lasers:0
 key_key.aether.accessory_menu:0
 key_Baubles Inventory:48
-key_tc.key.change_wand_focus:33
-key_tc.key.hover_harness:0
-key_tc.key.wand_toggle:0
+key_Change Wand Focus:0
+key_Activate Hover Harness:0
+key_Misc Wand Toggle:0
 key_Reload Shaders:0
 key_Toggle Shaders:0
 key_Shaderpack Selection Screen:0
